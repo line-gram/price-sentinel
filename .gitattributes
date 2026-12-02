@@ -1,0 +1,13 @@
+# Normalise line endings: checkout LF regardless of the cloner's core.autocrlf,
+# so shell scripts stay executable on macOS/Linux.
+* text=auto eol=lf
+
+*.sh    text eol=lf
+*.sol   text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.toml  text eol=lf
+*.lock  text eol=lf
+
+# Vendored dependency trees — keep their bytes as-is.
+lib/** -text
