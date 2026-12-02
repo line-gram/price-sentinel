@@ -1,0 +1,17 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# Secrets — never commit
+deployer-key.txt
+.env
+.deployer-wallet.json
+
+# Local run artifacts
+deploy-*.log
+run-*.log
+addresses.txt
+
+# Internal build log (pre-deployment notes; see DEPLOYMENT.md for the live record)
+build-note.md
